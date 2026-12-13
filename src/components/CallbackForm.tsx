@@ -71,7 +71,7 @@ export function CallbackForm({ onSubmit, onCancel, config, isSubmitting }: Callb
       {/* Header — centered, transparent */}
       <div className="cb-form-header">
         <h2 className="cb-form-title">Request a Callback</h2>
-        <p className="cb-form-subtitle">Weggy will call you directly</p>
+        <p className="cb-form-subtitle">K, your Kooler concierge, will call you directly</p>
         <button type="button" className="cb-form-close" onClick={onCancel} aria-label="Close">
           <XIcon size={15} />
         </button>
@@ -122,13 +122,13 @@ export function CallbackForm({ onSubmit, onCancel, config, isSubmitting }: Callb
         <div className="cb-bottom">
           <div className="cb-portrait-col">
             <div className="cb-portrait">
-              <img src={avatarPath} alt="Weggy"
+              <img src={avatarPath} alt="K, your Kooler concierge"
                 onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none' }} />
             </div>
           </div>
           <div className="cb-right">
             <div className="cb-note">
-              <span className="cb-note-title">Weggy's Note</span>
+              <span className="cb-note-title">K's Note</span>
               <p>"You can't sell trust. You build it — with persistence, grit, and a commitment to doing right by people. Integrity, respect, and honor...are the values at the heart of our work family. They're what push us to go above and beyond, every time."</p>
             </div>
             <label className={`cb-consent${errors.consent ? ' error' : ''}`}>

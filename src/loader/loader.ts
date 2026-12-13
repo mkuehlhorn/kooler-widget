@@ -50,11 +50,11 @@
   const language = attr('language', 'en');
   const primaryColor = attr('primary-color', '#FF671F');
   const accentColor = attr('accent-color', '#FF671F');
-  const agentName = attr('agent-name', 'Weggy');
+  const agentName = attr('agent-name', 'K, your Kooler concierge');
   const companyName = attr('company-name', 'Kooler Garage Doors');
   const greeting = attr(
     'greeting',
-    "Hi, I'm Weggy — how can I help you today?"
+    "Hi, I'm K, your Kooler concierge. How can I make your day even cooler?"
   );
   const suggestionChips = attr(
     'suggestion-chips',

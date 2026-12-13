@@ -10,7 +10,7 @@ function randomInterval(): number { return 8000 + Math.random() * 7000 }
 
 export function CollapsedBar({
   onExpand,
-  greetingText = "Hi, I'm Weggy — how can I help you today?",
+  greetingText = "Hi, I'm K, your Kooler concierge. How can I make your day even cooler?",
   avatarUrl,
 }: CollapsedBarProps) {
   const [isPulsing, setIsPulsing] = useState(false)
@@ -34,7 +34,7 @@ export function CollapsedBar({
       onClick={onExpand}
       role="button"
       tabIndex={0}
-      aria-label="Open chat with Weggy"
+      aria-label="Open chat with K, your Kooler concierge"
       onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') onExpand() }}
     >
       <div className="collapsed-bar-pill">
@@ -44,7 +44,7 @@ export function CollapsedBar({
       <div className="collapsed-bar-avatar">
         <img
           src={avatarUrl || '/weggy-avatar.jpg'}
-          alt="Weggy"
+          alt="K, your Kooler concierge"
           className="collapsed-bar-avatar-img"
           onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none' }}
         />

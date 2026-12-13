@@ -16,7 +16,7 @@ export function MessageBubble({ message, agentAvatarPath }: MessageBubbleProps) 
       <div className={`message-avatar${isUser ? ' message-avatar-user' : ' message-avatar-assistant'}`}>
         {isUser
           ? <UserIcon size={11} />
-          : <img src={agentAvatarPath} alt="Weggy" onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none' }} />
+          : <img src={agentAvatarPath} alt="K, your Kooler concierge" onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none' }} />
         }
       </div>
       <div className={`message-bubble${isUser ? ' message-bubble-user' : ' message-bubble-assistant'}${isError ? ' message-bubble-error' : ''}`}>
@@ -43,7 +43,7 @@ export function TypingIndicator({ agentAvatarPath }: { agentAvatarPath: string }
   return (
     <div className="message-row">
       <div className="message-avatar message-avatar-assistant">
-        <img src={agentAvatarPath} alt="Weggy" onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none' }} />
+        <img src={agentAvatarPath} alt="K, your Kooler concierge" onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none' }} />
       </div>
       <div className="message-bubble message-bubble-assistant">
         <div className="mette-typing-wrap">

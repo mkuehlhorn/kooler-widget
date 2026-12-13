@@ -14,7 +14,7 @@ export function SuggestionChips({ chips, onSelect }: SuggestionChipsProps) {
   if (!chips || chips.length === 0) return null;
   return (
     <div className="suggestion-chips-container">
-      <p className="suggestion-chips-label">Suggestions on what to ask Weggy</p>
+      <p className="suggestion-chips-label">Suggestions on what to ask K</p>
       <div className="suggestion-chips-grid">
         {chips.map((chip, index) => (
           <button

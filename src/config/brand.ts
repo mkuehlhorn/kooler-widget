@@ -20,10 +20,10 @@ export interface BrandConfig {
 }
 
 export const BRAND: BrandConfig = {
-  agentName: 'Weggy',
+  agentName: 'K',
   companyName: 'Kooler Garage Doors',
   greeting:
-    "Hi! I'm Weggy, your Kooler Garage Doors assistant. Are you dealing with an emergency, or would you like to schedule a service?",
+    "Hi! I'm K, your AI-powered Kooler concierge. Whatever you need, we got you. How can I make your day even cooler?",
   callbackSubtitle: 'A Kooler technician will call you shortly',
   callbackNote: "I'll make sure you get the fastest possible service!",
   callbackSuccessTitle: "You're all set!",
