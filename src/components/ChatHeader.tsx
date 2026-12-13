@@ -10,14 +10,14 @@ export function ChatHeader({ onClose, avatarUrl }: ChatHeaderProps) {
     <header className="chat-header">
       <div className="chat-header-avatar">
         <img
-          src={avatarUrl || '/weggy-avatar.jpg'}
+          src={avatarUrl || '/k-avatar.png'}
           alt="K, your Kooler concierge"
           onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none' }}
         />
       </div>
       <div className="chat-header-title">
         <h1>Ask K</h1>
-        <p>Your Kooler Garage Doors Assistant</p>
+        <p>Your AI-powered Kooler concierge</p>
       </div>
       {onClose && (
         <button

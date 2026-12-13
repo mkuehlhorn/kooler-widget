@@ -43,7 +43,7 @@ export function CollapsedBar({
       </div>
       <div className="collapsed-bar-avatar">
         <img
-          src={avatarUrl || '/weggy-avatar.jpg'}
+          src={avatarUrl || '/k-avatar.png'}
           alt="K, your Kooler concierge"
           className="collapsed-bar-avatar-img"
           onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none' }}

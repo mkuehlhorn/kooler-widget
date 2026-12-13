@@ -104,7 +104,7 @@ export function ChatWidget({ config }: ChatWidgetProps) {
 
   const handleCallbackCancel = useCallback(() => setWidgetState('expanded'), []);
 
-  const avatarPath = config.avatarPath ?? '/weggy-avatar.jpg';
+  const avatarPath = config.avatarPath ?? '/k-avatar.png';
 
   // ── Collapsed ───────────────────────────────────────────────────────────────
   if (widgetState === 'collapsed') {

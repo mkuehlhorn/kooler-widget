@@ -1,5 +1,5 @@
 // ONLY edit this file for branding.
-// Avatar: replace public/weggy-avatar.jpg with Kooler's avatar image.
+// Avatar: public/k-avatar.png = Kooler's approved standalone K mark (same file as the website icon) on white.
 // Colors: update primaryColor + accentColor below.
 // Everything else in the widget reads from this file — zero hardcoded brand values elsewhere.
 
@@ -30,7 +30,7 @@ export const BRAND: BrandConfig = {
   callbackSuccessMessage: "Got it! We'll call you within 30 minutes during business hours.",
   primaryColor: '#FF671F',
   accentColor: '#FF671F',
-  avatarPath: '/weggy-avatar.jpg',
+  avatarPath: '/k-avatar.png',
   privacyPolicyUrl: 'https://koolergaragedoors.com/privacy',
   emergencyPhone: '+1-XXX-XXX-XXXX', // ← FILL IN before go-live
   suggestionChips: [
